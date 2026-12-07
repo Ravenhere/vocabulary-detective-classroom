@@ -21,7 +21,7 @@
 
 ## 离线使用
 
-右键点击 [index.html](https://ravenhere.github.io/vocabulary-detective-classroom/index.html)，选择“将链接另存为”，保存后拷到白板电脑，用 Edge、Chrome 或其他现代浏览器打开。示例题库和游戏都在这一份 HTML 里，断网也可以使用，仍可选择自己的图片。
+右键点击 [offline.html](https://ravenhere.github.io/vocabulary-detective-classroom/offline.html)，选择“将链接另存为”，保存后拷到白板电脑，用 Edge、Chrome 或其他现代浏览器打开。示例题库和游戏都在这一份 HTML 里，断网也可以使用，仍可选择自己的图片。
 
 ## 更新内置题库
 
@@ -37,8 +37,11 @@ python3 tools/replace_deck.py 谢谢.png 合掌.jpg 棕熊.webp --before 1 2 --l
 # 替换题库里的第 7 张，保留其他图片和原有顺序设定
 python3 tools/replace_deck.py --replace 7 新图.jpg
 
-# 另存一份同样可以离线使用的游戏网页
+# 另存一份离线游戏网页，保留原网站题库
 python3 tools/replace_deck.py ./本课图片 --output ./本课大侦探.html
+
+# 根据目前网站的题库重新生成离线版
+python3 tools/replace_deck.py --export-offline
 ```
 
-传文件夹时按文件名排序，直接传文件时按参数顺序编号。编号从 1 开始，指内置题库的原始顺序。提交更新后的 `index.html` 到自己的 GitHub Pages 发布分支，即可把新题库分享给同行。
+传文件夹时按文件名排序，直接传文件时按参数顺序编号。编号从 1 开始，指内置题库的原始顺序。更新网站题库后，把 `index.html`、`assets/deck/` 和 `offline.html` 一起提交到自己的 GitHub Pages 发布分支，即可把新题库分享给同行。
