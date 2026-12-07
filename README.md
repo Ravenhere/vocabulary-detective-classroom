@@ -21,7 +21,7 @@
 
 ## 离线使用
 
-从仓库下载 [index.html](https://raw.githubusercontent.com/Ravenhere/vocabulary-detective-classroom/main/index.html)，拷到白板电脑，用 Edge、Chrome 或其他现代浏览器打开。示例题库和游戏都在这一份 HTML 里，断网也可以使用，仍可选择自己的图片。
+右键点击 [index.html](https://ravenhere.github.io/vocabulary-detective-classroom/index.html)，选择“将链接另存为”，保存后拷到白板电脑，用 Edge、Chrome 或其他现代浏览器打开。示例题库和游戏都在这一份 HTML 里，断网也可以使用，仍可选择自己的图片。
 
 ## 更新内置题库
 
